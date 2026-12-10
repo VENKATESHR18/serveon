@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
@@ -15,7 +14,6 @@ import {
   Check,
   Home,
   LockKeyhole,
-
   CircleUserRound,
 } from 'lucide-react';
 
